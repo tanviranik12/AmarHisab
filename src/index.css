@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Bengali", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-blue-50: #fdf5f2;
+  --color-blue-100: #fae8e0;
+  --color-blue-200: #f3cab9;
+  --color-blue-300: #eca78e;
+  --color-blue-400: #e37e5c;
+  --color-blue-500: #d9633a;
+  --color-blue-600: #c14b24;
+  --color-blue-700: #a03a1e;
+  --color-blue-800: #80301a;
+  --color-blue-900: #672917;
+  --color-blue-950: #37130a;
+}
